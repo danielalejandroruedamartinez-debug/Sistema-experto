@@ -3,9 +3,17 @@
 Sistema experto simple, escrito en Python puro (reglas `if / elif / else`), que recomienda la plataforma de streaming más adecuada según **precio**, **géneros preferidos** y **valoración media** de las series disponibles.
 
 Este proyecto implementa la base de conocimiento descrita en el informe *"Recomendación de plataformas de streaming en 2026: sistema experto"*, sustituyendo la lógica difusa completa por un motor de reglas explícitas y explicables, más sencillo de leer y mantener.
-
+ # Equipo:
+ . Daniel alejandro
+ . Santiago baez
+ . Tomas zorro
+ . Juan esteban
 ---
+# PROMT
 
+necesito el redme o la base de conocimiento/reglas de un sistema experto en que plataforma de streaming seria mejor suscribirse este 2026 teniendo en cuenta,precio,generos y valoracion general de las series de cada plataforma
+@Investiga a fondo
+---
 ## Índice
 
 1. [Introducción](#introducción)
